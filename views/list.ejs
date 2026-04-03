@@ -1,0 +1,14 @@
+<h1>Danh sách bài viết</h1>
+
+<a href="/create">Thêm bài viết</a>
+
+<ul>
+    <% posts.forEach(p => { %>
+        <li>
+            <b><%= p.title %></b>
+            <a href="/posts/<%= p.id %>">Xem</a>
+            <a href="/edit/<%= p.id %>">Sửa</a>
+            <a href="/delete/<%= p.id %>">Xóa</a>
+        </li>
+    <% }) %>
+</ul>
